@@ -1,0 +1,23 @@
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-button {
+  background-color: #10b981;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.Delete-button {
+  background-color: #ef4444;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.edit-button:disabled,
+.Delete-button:disabled {
+  background-color: #94a3b8;
+}

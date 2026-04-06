@@ -1,0 +1,32 @@
+.main-budget-box {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap; 
+  width: 100%;    
+  padding: 20px 0;
+}
+
+.inner-Budget-box {
+  flex: 1;
+  min-width: 250px;
+  height: 130px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 15px;
+  background: white;
+  padding: 15px;
+}
+
+.expense-card {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.expense-card-heading {
+  color: rgb(150, 150, 150);
+  font-weight: 400;
+  margin-bottom: 5px;
+}
+
+#third-expense-card {
+  padding-left: 0; 
+}

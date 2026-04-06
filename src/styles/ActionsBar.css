@@ -1,0 +1,25 @@
+.Category {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+
+  margin: 20px 0;
+}
+
+.add-budget {
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.add-budget:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.add-budget:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}

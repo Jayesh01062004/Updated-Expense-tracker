@@ -1,0 +1,31 @@
+.output-table-container {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.output-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.output-table thead {
+  background-color: #1e293b;
+  color: white;
+}
+
+.output-table th,
+.output-table td {
+  padding: 12px;
+  text-align: left;
+}
+
+.output-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.output-table tbody tr:hover {
+  background-color: #f1f5f9;
+}

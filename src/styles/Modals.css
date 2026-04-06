@@ -1,0 +1,141 @@
+/* Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background-color: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+/* Common modal box */
+.modal-box,
+.budget-modal-box,
+.delete-modal-box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 380px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Delete modal specific layout */
+.delete-modal-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Header */
+.add-buget-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Close button */
+.cancel {
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+}
+
+/* Title */
+.add-budget-text {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Divider */
+.add-budget-hr {
+  margin: 10px 0;
+  border: 1px solid #ddd;
+}
+
+/* Labels */
+.Amount-text {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Inputs */
+.add-budget-user-input,
+.category-user-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+/* Submit button */
+.add-exp-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Delete modal styles */
+.warning-sign {
+  background-color: #dc2626;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 10px;
+}
+
+.warning-sign-text {
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.are-you-sure {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.no-going-back {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Buttons row */
+.delete-modal-box > div:last-child {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+.cancel-button {
+  background-color: #e5e7eb;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+.delete-button {
+  background-color: #dc2626;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
